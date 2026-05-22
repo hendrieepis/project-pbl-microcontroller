@@ -5,9 +5,15 @@ Untuk merancang proyek Microcontroller berbasis **Project-Based Learning (PBL)**
 > ### ⚠️ Catatan Penting: Visualisasi Tidak Harus Pakai Internet
 >
 > Proyek **tidak diwajibkan menggunakan internet** untuk menampilkan data. Visualisasi dan monitoring dapat dilakukan sepenuhnya **di komputer desktop/laptop** menggunakan tools seperti:
-> - **Python** (`matplotlib`, `pyserial`, `tkinter`, `PyQt`) — baca data dari port serial AVR dan tampilkan grafik secara real-time.
+> - **Python + Tkinter** — GUI sederhana bawaan Python, cocok untuk dashboard ringan tanpa dependensi tambahan.
+> - **Python + PyQt / PySide** — GUI lebih kaya fitur, mendukung widget dan layout yang lebih kompleks.
+> - **Python + wxPython (wxWidget)** — alternatif GUI Python berbasis native OS, tampilan menyesuaikan platform.
+> - **Python + matplotlib / pyserial** — baca data dari port serial AVR dan tampilkan grafik real-time.
+> - **Processing IDE** — visualisasi data serial berbasis canvas, sintaks mirip Arduino.
+> - **Node-RED** — visual flow-based programming, cocok untuk dashboard interaktif via browser lokal (tanpa internet).
 > - **Serial Plotter Arduino IDE** — visualisasi sederhana tanpa instalasi tambahan.
-> - **Processing IDE** — visualisasi data serial berbasis canvas.
+>
+> **Mahasiswa bebas menggunakan software atau framework visualisasi apapun** selama dapat membaca data dari port serial AVR (UART) dan menampilkannya secara informatif. Tidak ada batasan pilihan tools — yang dinilai adalah kejelasan data yang ditampilkan dan relevansinya dengan proyek.
 >
 > Pendekatan ini **lebih sederhana, tidak butuh konfigurasi jaringan**, dan tetap memenuhi semua tujuan pembelajaran. Pilih internet/cloud hanya jika ada alasan kuat dari kebutuhan proyek (contoh: monitoring jarak jauh dari lokasi berbeda).
 
