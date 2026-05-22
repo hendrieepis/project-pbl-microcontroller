@@ -190,3 +190,7 @@ Tekankan pada:
 - [ ] Tabel spesifikasi teknis lengkap (tegangan kerja, arus, protokol komunikasi)
 - [ ] Link simulasi Wokwi atau Proteus (jika sudah ada)
 - [ ] Referensi atau aplikasi sejenis yang menginspirasi proyek
+
+## Referensi
+
+- https://github.com/hendrieepis/Git-Mudah-Panduan-Praktis
