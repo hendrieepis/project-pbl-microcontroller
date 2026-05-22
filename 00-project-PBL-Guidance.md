@@ -29,14 +29,17 @@ Untuk merancang proyek Microcontroller berbasis **Project-Based Learning (PBL)**
 
 | No | Peran | Jumlah | Tanggung Jawab Utama |
 |---|---|---|---|
-| 1 | **Project Manager** | 1 | Koordinasi tim, manajemen GitHub Project/Issues, timeline, presentasi |
-| 2 | **Hardware Specialist** | 2 | Soldering komponen pada Shield, wiring, foto dokumentasi hardware per tahapan |
-| 3 | **Firmware Developer** | 2 | Simulasi Wokwi, pemrograman AVR C/C++, driver peripheral (Timer, ADC, Interrupt, UART) |
-| 4 | **Integration & QA** | 1 | Integrasi simulasi → hardware, pengujian, kalibrasi, kelengkapan dokumentasi GitHub |
+| 1 | **Project Manager** | 1 | Koordinasi tim, manajemen GitHub Project/Issues, timeline, presentasi, dokumentasi teknis |
+| 2 | **Hardware Designer** | 1 | Perancangan skematik dan PCB (KiCad/EasyEDA), BOM komponen |
+| 3 | **Hardware Technician** | 1 | Soldering, assembly, wiring, foto dokumentasi hardware per tahapan |
+| 4 | **Firmware Developer** | 2 | Simulasi Wokwi, pemrograman AVR C/C++, driver peripheral (Timer, ADC, Interrupt, UART) |
+| 5 | **Software & Integration** | 1 | Visualisasi data (Python GUI/Node-RED), integrasi sistem end-to-end, pengujian & kalibrasi |
 
 > **Semua anggota wajib berkontribusi ke GitHub.** Penilaian kolaborasi dilihat dari jumlah dan kualitas commit masing-masing anggota — bukan hanya siapa yang upload file akhir.
 
-**Pembentukan kelompok**: Lakukan survei awal untuk mengetahui keahlian mahasiswa (lebih ke hardware atau software), lalu bentuk kelompok yang komplementer. Semua anggota langsung bergabung ke repository GitHub tim di hari pertama.
+> **Catatan Pembagian Peran Hardware:** Hardware Designer dan Hardware Technician adalah dua peran berbeda — satu fokus di desain digital (skematik/PCB di komputer), satu fokus eksekusi fisik (soldering/assembly). Pemisahan ini mencegah bottleneck karena keduanya bisa berjalan paralel. Jika alat/kapasitas terbatas, kedua peran ini dapat dipegang satu orang yang merangkap, dan slot satunya dialihkan ke Firmware atau Software.
+
+**Pembentukan kelompok**: Lakukan survei awal untuk mengetahui keahlian mahasiswa (hardware, firmware, atau software), lalu bentuk kelompok yang komplementer. Semua anggota langsung bergabung ke repository GitHub tim di hari pertama.
 
 ---
 
